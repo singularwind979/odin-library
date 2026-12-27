@@ -1,9 +1,6 @@
-# web-starter
+# Library
 
-A minimal, hand-authored HTML + CSS + TypeScript starter.
-
-The CSS is a small utility framework organized in cascade layers, with design
-tokens, bare-element defaults, and utilities.
+A library built as my solution to [The Odin Project's Library project](https://www.theodinproject.com/lessons/javascript-library).
 
 ## Tech stack
 
@@ -63,7 +60,8 @@ npm run watch
 
 ## Status
 
-Blank scaffold: the page body is empty and no TypeScript has been written yet.
+Work in progress: the project is being initialized from the starter. Page
+structure, styling, and behavior are not implemented yet.
 
 ## License
 
